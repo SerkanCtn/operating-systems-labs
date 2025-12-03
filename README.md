@@ -9,6 +9,7 @@ Each example has:
 
 ## Structure
 
+```
 operating-systems-labs/
 ├── README.md
 ├── example-01/
@@ -51,11 +52,12 @@ operating-systems-labs/
     ├── main.c
     ├── explanation.md
     └── app
+```
 
 ## How to compile
 
 Just use:
-```
+```bash
 gcc main.c -o app
 ./app
 ```
